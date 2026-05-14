@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
@@ -24,6 +25,40 @@ export default function Home() {
               <p className="text-sm text-muted-foreground">
                 Free forever. No credit card required.
               </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Hero Images Section with Tabs */}
+        <section className="border-t border-gray-200 bg-white py-16">
+          <div className="container mx-auto px-4">
+            <div className="mx-auto max-w-6xl">
+              {/* Tabs */}
+              <div className="flex gap-2 justify-center mb-8">
+                <Button> Organize Applications</Button>
+                <Button> Get Hired </Button>
+                <Button> Manage Boards </Button>
+                <div className="relative mx-auto max-w-5xl">
+                  <Image
+                    src="/hero-images/hero1.png"
+                    alt="Organize Applications"
+                    width={1200}
+                    height={800}
+                  />
+                  <Image
+                    src="/hero-images/hero2.png"
+                    alt="Get Hired"
+                    width={1200}
+                    height={800}
+                  />
+                  <Image
+                    src="/hero-images/hero3.png"
+                    alt="Manage Boards"
+                    width={1200}
+                    height={800}
+                  />
+                </div>
+              </div>
             </div>
           </div>
         </section>
